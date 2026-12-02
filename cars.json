@@ -1,64 +1,84 @@
 {
-  "last_updated": "2026-11-26 00:11:24 MST",
+  "last_updated": "2026-12-02 13:28:25 MST",
   "cars": [
     {
-      "title": "2023 Jeep Grand Cherokee Limited",
-      "details": "70,376 Miles Automatic 4X4 3.6L V-6",
-      "bid_price": "$19,900",
-      "bin_price": "$25,000",
-      "bid_end_date": "12/2/26 9:00 AM",
-      "image": "https://repos.americafirst.com/storage/images/unit-pictures/6aff839b40632.jpeg",
-      "url": "https://repos.americafirst.com/units/3445",
+      "title": "2024 Buick Envista Sport Touring",
+      "details": "52,378 Miles Automatic FWD 1.2L I-3",
+      "bid_price": "$17,000",
+      "bin_price": "$23,000",
+      "bid_end_date": "12/9/26 9:00 AM",
+      "image": "https://repos.americafirst.com/storage/images/unit-pictures/6b07489d53228.jpeg",
+      "url": "https://repos.americafirst.com/units/3448",
       "source": "AFCU"
     },
     {
-      "title": "2025 Kawasaki Ninja ZX-10R Base",
-      "details": "5,026 Miles 998cc",
-      "bid_price": "$12,000",
-      "bin_price": "$17,000",
-      "bid_end_date": "12/2/26 9:00 AM",
-      "image": "https://repos.americafirst.com/storage/images/unit-pictures/6afcd469cf55f.jpeg",
-      "url": "https://repos.americafirst.com/units/3444",
+      "title": "2025 CFMOTO SS 675",
+      "details": "2,237 Miles 675cc",
+      "bid_price": "$3,905",
+      "bin_price": "$5,800",
+      "bid_end_date": "12/9/26 9:00 AM",
+      "image": "https://repos.americafirst.com/storage/images/unit-pictures/6b0771105f39e.jpeg",
+      "url": "https://repos.americafirst.com/units/3453",
       "source": "AFCU"
     },
     {
-      "title": "2020 Kia Optima Special Edition",
-      "details": "120,274 Miles Automatic FWD 2.4L I-4",
-      "bid_price": "$6,756",
-      "bin_price": "$10,500",
-      "bid_end_date": "12/2/26 9:00 AM",
-      "image": "https://repos.americafirst.com/storage/images/unit-pictures/6afccb8f3a86f.jpeg",
-      "url": "https://repos.americafirst.com/units/3441",
-      "source": "AFCU"
-    },
-    {
-      "title": "2024 Polaris RZR XP 4 1000 Sport",
-      "details": "3,987 Miles 999cc",
-      "bid_price": "$14,450",
-      "bin_price": "$17,000",
-      "bid_end_date": "12/2/26 9:00 AM",
-      "image": "https://repos.americafirst.com/storage/images/unit-pictures/6afccdbcef007.jpeg",
-      "url": "https://repos.americafirst.com/units/3442",
-      "source": "AFCU"
-    },
-    {
-      "title": "2019 Subaru Impreza 2.0i",
-      "details": "103,533 Miles Manual AWD 2.0L H-4",
-      "bid_price": "$5,200",
-      "bin_price": "$8,500",
-      "bid_end_date": "12/2/26 9:00 AM",
-      "image": "https://repos.americafirst.com/storage/images/unit-pictures/6b00754e41a4f.jpeg",
-      "url": "https://repos.americafirst.com/units/3446",
-      "source": "AFCU"
-    },
-    {
-      "title": "2022 VENGEANCE by FOREST RIVER ROGUE 26VKS",
+      "title": "2024 FOREST RIVER GREY WOLF",
       "details": "",
-      "bid_price": "$23,000",
-      "bin_price": "$28,000",
-      "bid_end_date": "12/2/26 9:00 AM",
-      "image": "https://repos.americafirst.com/storage/images/unit-pictures/6afcd0d5baa9c.jpeg",
-      "url": "https://repos.americafirst.com/units/3443",
+      "bid_price": "$19,000",
+      "bin_price": "$22,000",
+      "bid_end_date": "12/9/26 9:00 AM",
+      "image": "https://repos.americafirst.com/storage/images/unit-pictures/6b077382c3960.jpeg",
+      "url": "https://repos.americafirst.com/units/3454",
+      "source": "AFCU"
+    },
+    {
+      "title": "2021 Jeep Compass Limited",
+      "details": "83,587 Miles Automatic 4X4 2.4L I-4",
+      "bid_price": "$9,500",
+      "bin_price": "$16,000",
+      "bid_end_date": "12/9/26 9:00 AM",
+      "image": "https://repos.americafirst.com/storage/images/unit-pictures/6b076ea0618e9.jpeg",
+      "url": "https://repos.americafirst.com/units/3452",
+      "source": "AFCU"
+    },
+    {
+      "title": "2026 Mazda CX-30 2.5 S Aire Edition",
+      "details": "7,514 Miles Automatic AWD 2.5L I-4",
+      "bid_price": "$24,000",
+      "bin_price": "$27,000",
+      "bid_end_date": "12/9/26 9:00 AM",
+      "image": "https://repos.americafirst.com/storage/images/unit-pictures/6b076ab74d741.jpeg",
+      "url": "https://repos.americafirst.com/units/3450",
+      "source": "AFCU"
+    },
+    {
+      "title": "2022 Subaru Ascent Onyx Edition",
+      "details": "93,761 Miles CVT AWD 2.4L H-4",
+      "bid_price": "$16,000",
+      "bin_price": "$21,900",
+      "bid_end_date": "12/9/26 9:00 AM",
+      "image": "https://repos.americafirst.com/storage/images/unit-pictures/6b07443e7d402.jpeg",
+      "url": "https://repos.americafirst.com/units/3447",
+      "source": "AFCU"
+    },
+    {
+      "title": "2020 Toyota 4Runner SR5",
+      "details": "130,854 Miles Automatic 4X4 4.0L V-6",
+      "bid_price": "$21,900",
+      "bin_price": "$26,000",
+      "bid_end_date": "12/9/26 9:00 AM",
+      "image": "https://repos.americafirst.com/storage/images/unit-pictures/6b076c48c3011.jpeg",
+      "url": "https://repos.americafirst.com/units/3451",
+      "source": "AFCU"
+    },
+    {
+      "title": "2026 Volkswagen Jetta Sport",
+      "details": "14,011 Miles Automatic FWD 1.5L I-4",
+      "bid_price": "$17,700",
+      "bin_price": "$21,000",
+      "bid_end_date": "12/9/26 9:00 AM",
+      "image": "https://repos.americafirst.com/storage/images/unit-pictures/6b075744a9c3b.jpeg",
+      "url": "https://repos.americafirst.com/units/3449",
       "source": "AFCU"
     }
   ]
